@@ -1,0 +1,12 @@
+watchdog
+PyPDF2
+pdfplumber
+pytesseract
+Pillow
+scikit-learn
+joblib
+numpy
+flask
+pyyaml
+openai
+google-generativeai

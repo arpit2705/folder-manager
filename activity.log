@@ -1,0 +1,356 @@
+2025-12-04 02:13:43 - INFO - Starting Autonomous File Organizer...
+2025-12-04 02:13:43 - INFO - Web Interface started at http://localhost:5000
+2025-12-04 02:13:43 - INFO - Started watching directory: C:/Users/arpit/Downloads
+2025-12-04 02:13:43 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-04 02:13:43 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-04 02:13:48 - INFO - 127.0.0.1 - - [04/Dec/2025 02:13:48] "GET / HTTP/1.1" 200 -
+2025-12-04 02:13:49 - INFO - 127.0.0.1 - - [04/Dec/2025 02:13:49] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-04 02:13:53 - INFO - 127.0.0.1 - - [04/Dec/2025 02:13:53] "GET /logs HTTP/1.1" 200 -
+2025-12-04 02:13:59 - INFO - No actions to undo.
+2025-12-04 02:13:59 - INFO - 127.0.0.1 - - [04/Dec/2025 02:13:59] "[31m[1mPOST /undo HTTP/1.1[0m" 400 -
+2025-12-04 02:15:36 - INFO - 127.0.0.1 - - [04/Dec/2025 02:15:36] "GET / HTTP/1.1" 200 -
+2025-12-04 02:15:58 - INFO - 127.0.0.1 - - [04/Dec/2025 02:15:58] "GET / HTTP/1.1" 200 -
+2025-12-04 02:15:59 - INFO - 127.0.0.1 - - [04/Dec/2025 02:15:59] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-04 02:16:02 - INFO - 127.0.0.1 - - [04/Dec/2025 02:16:02] "GET /logs HTTP/1.1" 200 -
+2025-12-04 02:17:33 - INFO - Watcher stopped.
+2025-12-04 02:17:54 - INFO - Starting Autonomous File Organizer...
+2025-12-04 02:17:54 - INFO - Web Interface started at http://localhost:5000
+2025-12-04 02:17:54 - INFO - Started watching directory: C:/Users/arpit/Downloads
+2025-12-04 02:17:54 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-04 02:17:54 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-04 02:18:05 - INFO - 127.0.0.1 - - [04/Dec/2025 02:18:05] "GET /logs HTTP/1.1" 200 -
+2025-12-04 02:18:09 - INFO - 127.0.0.1 - - [04/Dec/2025 02:18:09] "GET / HTTP/1.1" 200 -
+2025-12-04 02:18:09 - INFO - 127.0.0.1 - - [04/Dec/2025 02:18:09] "GET /static/style.css HTTP/1.1" 200 -
+2025-12-04 02:18:21 - INFO - 127.0.0.1 - - [04/Dec/2025 02:18:21] "GET /logs HTTP/1.1" 200 -
+2025-12-04 02:29:56 - INFO - Detected file change: C:/Users/arpit/Downloads\ideaIU-2025.2.4.exe
+2025-12-04 02:29:56 - INFO - Processing file: C:/Users/arpit/Downloads\ideaIU-2025.2.4.exe
+2025-12-04 02:29:56 - INFO - Unsupported file type for content extraction: .exe
+2025-12-04 02:29:56 - INFO - Classified C:/Users/arpit/Downloads\ideaIU-2025.2.4.exe as others
+2025-12-04 02:29:56 - INFO - Moved C:/Users/arpit/Downloads\ideaIU-2025.2.4.exe to C:/Users/arpit/OneDrive/Desktop/mini_project1/Organized\Others\ideaIU-2025.2.4.exe
+2025-12-04 02:30:30 - INFO - Detected file change: C:/Users/arpit/Downloads\562a7819-faec-4727-ac67-b4bb44d72335.tmp
+2025-12-04 02:30:30 - INFO - Processing file: C:/Users/arpit/Downloads\562a7819-faec-4727-ac67-b4bb44d72335.tmp
+2025-12-04 02:30:30 - INFO - Unsupported file type for content extraction: .tmp
+2025-12-04 02:30:30 - INFO - Classified C:/Users/arpit/Downloads\562a7819-faec-4727-ac67-b4bb44d72335.tmp as others
+2025-12-04 02:30:30 - INFO - Moved C:/Users/arpit/Downloads\562a7819-faec-4727-ac67-b4bb44d72335.tmp to C:/Users/arpit/OneDrive/Desktop/mini_project1/Organized\Others\562a7819-faec-4727-ac67-b4bb44d72335.tmp
+2025-12-04 02:30:33 - INFO - Detected file change: C:/Users/arpit/Downloads\istockphoto-95658927-612x612.jpg
+2025-12-04 02:30:33 - INFO - Processing file: C:/Users/arpit/Downloads\istockphoto-95658927-612x612.jpg
+2025-12-04 02:30:33 - ERROR - Error performing OCR on C:/Users/arpit/Downloads\istockphoto-95658927-612x612.jpg: [Errno 2] No such file or directory: 'C:/Users/arpit/Downloads\\istockphoto-95658927-612x612.jpg'
+2025-12-04 02:30:33 - INFO - Classified C:/Users/arpit/Downloads\istockphoto-95658927-612x612.jpg as images
+2025-12-04 02:30:33 - ERROR - File not found: C:/Users/arpit/Downloads\istockphoto-95658927-612x612.jpg
+2025-12-04 02:30:47 - INFO - Detected file change: C:/Users/arpit/Downloads\dfe22665-024d-42b8-b92e-1452b2cd19f9.tmp
+2025-12-04 02:30:47 - INFO - Processing file: C:/Users/arpit/Downloads\dfe22665-024d-42b8-b92e-1452b2cd19f9.tmp
+2025-12-04 02:30:47 - INFO - Unsupported file type for content extraction: .tmp
+2025-12-04 02:30:47 - INFO - Classified C:/Users/arpit/Downloads\dfe22665-024d-42b8-b92e-1452b2cd19f9.tmp as others
+2025-12-04 02:30:47 - ERROR - File not found: C:/Users/arpit/Downloads\dfe22665-024d-42b8-b92e-1452b2cd19f9.tmp
+2025-12-04 02:30:48 - INFO - Detected file change: C:/Users/arpit/Downloads\Unconfirmed 377595.crdownload
+2025-12-04 02:30:48 - INFO - Processing file: C:/Users/arpit/Downloads\Unconfirmed 377595.crdownload
+2025-12-04 02:30:48 - INFO - Unsupported file type for content extraction: .crdownload
+2025-12-04 02:30:48 - INFO - Classified C:/Users/arpit/Downloads\Unconfirmed 377595.crdownload as others
+2025-12-04 02:30:48 - ERROR - File not found: C:/Users/arpit/Downloads\Unconfirmed 377595.crdownload
+2025-12-04 02:30:49 - INFO - Detected file change: C:/Users/arpit/Downloads\istockphoto-95658927-612x612.jpg
+2025-12-04 02:30:49 - INFO - Processing file: C:/Users/arpit/Downloads\istockphoto-95658927-612x612.jpg
+2025-12-04 02:30:49 - ERROR - Error performing OCR on C:/Users/arpit/Downloads\istockphoto-95658927-612x612.jpg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-12-04 02:30:49 - WARNING - Tesseract OCR is not installed or not found in PATH.
+2025-12-04 02:30:49 - INFO - Classified C:/Users/arpit/Downloads\istockphoto-95658927-612x612.jpg as images
+2025-12-04 02:30:49 - INFO - Moved C:/Users/arpit/Downloads\istockphoto-95658927-612x612.jpg to C:/Users/arpit/OneDrive/Desktop/mini_project1/Organized\Images\istockphoto-95658927-612x612.jpg
+2025-12-04 02:31:31 - INFO - 127.0.0.1 - - [04/Dec/2025 02:31:31] "GET / HTTP/1.1" 200 -
+2025-12-04 02:31:31 - INFO - 127.0.0.1 - - [04/Dec/2025 02:31:31] "GET /static/style.css HTTP/1.1" 200 -
+2025-12-04 02:32:29 - INFO - Detected file change: C:/Users/arpit/Downloads\781ccccf-f07f-41a0-bda1-ecd7e47a6bf2.tmp
+2025-12-04 02:32:29 - INFO - Processing file: C:/Users/arpit/Downloads\781ccccf-f07f-41a0-bda1-ecd7e47a6bf2.tmp
+2025-12-04 02:32:29 - INFO - Unsupported file type for content extraction: .tmp
+2025-12-04 02:32:29 - INFO - Classified C:/Users/arpit/Downloads\781ccccf-f07f-41a0-bda1-ecd7e47a6bf2.tmp as others
+2025-12-04 02:32:29 - INFO - Moved C:/Users/arpit/Downloads\781ccccf-f07f-41a0-bda1-ecd7e47a6bf2.tmp to C:/Users/arpit/OneDrive/Desktop/mini_project1/Organized\Others\781ccccf-f07f-41a0-bda1-ecd7e47a6bf2.tmp
+2025-12-04 02:32:45 - INFO - Detected file change: C:/Users/arpit/Downloads\91efe1e7-e96e-4cdf-b0ef-192a878c6801.tmp
+2025-12-04 02:32:45 - INFO - Processing file: C:/Users/arpit/Downloads\91efe1e7-e96e-4cdf-b0ef-192a878c6801.tmp
+2025-12-04 02:32:45 - INFO - Unsupported file type for content extraction: .tmp
+2025-12-04 02:32:45 - INFO - Classified C:/Users/arpit/Downloads\91efe1e7-e96e-4cdf-b0ef-192a878c6801.tmp as others
+2025-12-04 02:32:45 - INFO - Moved C:/Users/arpit/Downloads\91efe1e7-e96e-4cdf-b0ef-192a878c6801.tmp to C:/Users/arpit/OneDrive/Desktop/mini_project1/Organized\Others\91efe1e7-e96e-4cdf-b0ef-192a878c6801.tmp
+2025-12-04 02:32:50 - INFO - Detected file change: C:/Users/arpit/Downloads\istockphoto-174662203-612x612.jpg
+2025-12-04 02:32:50 - INFO - Processing file: C:/Users/arpit/Downloads\istockphoto-174662203-612x612.jpg
+2025-12-04 02:32:50 - ERROR - Error performing OCR on C:/Users/arpit/Downloads\istockphoto-174662203-612x612.jpg: [Errno 2] No such file or directory: 'C:/Users/arpit/Downloads\\istockphoto-174662203-612x612.jpg'
+2025-12-04 02:32:50 - INFO - Classified C:/Users/arpit/Downloads\istockphoto-174662203-612x612.jpg as images
+2025-12-04 02:32:50 - ERROR - File not found: C:/Users/arpit/Downloads\istockphoto-174662203-612x612.jpg
+2025-12-04 02:32:58 - INFO - Detected file change: C:/Users/arpit/Downloads\garbage.jpg
+2025-12-04 02:32:58 - INFO - Processing file: C:/Users/arpit/Downloads\garbage.jpg
+2025-12-04 02:32:58 - ERROR - Error performing OCR on C:/Users/arpit/Downloads\garbage.jpg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-12-04 02:32:58 - WARNING - Tesseract OCR is not installed or not found in PATH.
+2025-12-04 02:32:58 - INFO - Classified C:/Users/arpit/Downloads\garbage.jpg as images
+2025-12-04 02:32:58 - INFO - Moved C:/Users/arpit/Downloads\garbage.jpg to C:/Users/arpit/OneDrive/Desktop/mini_project1/Organized\Images\garbage.jpg
+2025-12-04 02:33:50 - INFO - Detected file change: C:/Users/arpit/Downloads\potholes1200x630.jpg
+2025-12-04 02:33:50 - INFO - Processing file: C:/Users/arpit/Downloads\potholes1200x630.jpg
+2025-12-04 02:33:50 - ERROR - Error performing OCR on C:/Users/arpit/Downloads\potholes1200x630.jpg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-12-04 02:33:50 - WARNING - Tesseract OCR is not installed or not found in PATH.
+2025-12-04 02:33:50 - INFO - Classified C:/Users/arpit/Downloads\potholes1200x630.jpg as images
+2025-12-04 02:33:50 - INFO - Moved C:/Users/arpit/Downloads\potholes1200x630.jpg to C:/Users/arpit/OneDrive/Desktop/mini_project1/Organized\Images\potholes1200x630.jpg
+2025-12-04 02:34:19 - INFO - 127.0.0.1 - - [04/Dec/2025 02:34:19] "GET / HTTP/1.1" 200 -
+2025-12-04 02:34:19 - INFO - 127.0.0.1 - - [04/Dec/2025 02:34:19] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-04 02:34:22 - INFO - 127.0.0.1 - - [04/Dec/2025 02:34:22] "GET /logs HTTP/1.1" 200 -
+2025-12-04 02:36:27 - INFO - 127.0.0.1 - - [04/Dec/2025 02:36:27] "GET / HTTP/1.1" 200 -
+2025-12-04 02:36:27 - INFO - 127.0.0.1 - - [04/Dec/2025 02:36:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-04 02:36:36 - INFO - 127.0.0.1 - - [04/Dec/2025 02:36:36] "GET /logs HTTP/1.1" 200 -
+2025-12-04 02:38:56 - INFO - Watcher stopped.
+2025-12-04 02:39:07 - INFO - Starting Autonomous File Organizer...
+2025-12-04 02:39:07 - INFO - Web Interface started at http://localhost:5000
+2025-12-04 02:39:07 - INFO - Started watching directory: C:/Users/arpit/Downloads
+2025-12-04 02:39:07 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-04 02:39:07 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-04 02:39:12 - INFO - 127.0.0.1 - - [04/Dec/2025 02:39:12] "GET / HTTP/1.1" 200 -
+2025-12-04 02:39:12 - INFO - 127.0.0.1 - - [04/Dec/2025 02:39:12] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-04 02:40:08 - INFO - Detected file change: C:/Users/arpit/Downloads\4.jpg
+2025-12-04 02:40:08 - INFO - Processing file: C:/Users/arpit/Downloads\4.jpg
+2025-12-04 02:40:08 - ERROR - Error performing OCR on C:/Users/arpit/Downloads\4.jpg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-12-04 02:40:08 - WARNING - Tesseract OCR is not installed or not found in PATH.
+2025-12-04 02:40:08 - INFO - Classified C:/Users/arpit/Downloads\4.jpg as images
+2025-12-04 02:40:08 - INFO - Moved C:/Users/arpit/Downloads\4.jpg to C:/Users/arpit/OneDrive/Desktop/mini_project1/Organized\Images\4.jpg
+2025-12-04 02:40:09 - INFO - Detected file change: C:/Users/arpit/Downloads\5.jpg
+2025-12-04 02:40:09 - INFO - Processing file: C:/Users/arpit/Downloads\5.jpg
+2025-12-04 02:40:09 - ERROR - Error performing OCR on C:/Users/arpit/Downloads\5.jpg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-12-04 02:40:09 - WARNING - Tesseract OCR is not installed or not found in PATH.
+2025-12-04 02:40:09 - INFO - Classified C:/Users/arpit/Downloads\5.jpg as images
+2025-12-04 02:40:09 - INFO - Moved C:/Users/arpit/Downloads\5.jpg to C:/Users/arpit/OneDrive/Desktop/mini_project1/Organized\Images\5.jpg
+2025-12-04 02:40:10 - INFO - Detected file change: C:/Users/arpit/Downloads\wrong parking.jpg
+2025-12-04 02:40:10 - INFO - Processing file: C:/Users/arpit/Downloads\wrong parking.jpg
+2025-12-04 02:40:10 - ERROR - Error performing OCR on C:/Users/arpit/Downloads\wrong parking.jpg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-12-04 02:40:10 - WARNING - Tesseract OCR is not installed or not found in PATH.
+2025-12-04 02:40:10 - INFO - Classified C:/Users/arpit/Downloads\wrong parking.jpg as images
+2025-12-04 02:40:10 - INFO - Moved C:/Users/arpit/Downloads\wrong parking.jpg to C:/Users/arpit/OneDrive/Desktop/mini_project1/Organized\Images\wrong parking.jpg
+2025-12-04 02:40:11 - INFO - Detected file change: C:/Users/arpit/Downloads\waterleakage.jpg
+2025-12-04 02:40:11 - INFO - Processing file: C:/Users/arpit/Downloads\waterleakage.jpg
+2025-12-04 02:40:11 - ERROR - Error performing OCR on C:/Users/arpit/Downloads\waterleakage.jpg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-12-04 02:40:11 - WARNING - Tesseract OCR is not installed or not found in PATH.
+2025-12-04 02:40:11 - INFO - Classified C:/Users/arpit/Downloads\waterleakage.jpg as images
+2025-12-04 02:40:11 - INFO - Moved C:/Users/arpit/Downloads\waterleakage.jpg to C:/Users/arpit/OneDrive/Desktop/mini_project1/Organized\Images\waterleakage.jpg
+2025-12-04 02:40:12 - INFO - Detected file change: C:/Users/arpit/Downloads\istockphoto-184086176-612x612.jpg
+2025-12-04 02:40:12 - INFO - Processing file: C:/Users/arpit/Downloads\istockphoto-184086176-612x612.jpg
+2025-12-04 02:40:12 - ERROR - Error performing OCR on C:/Users/arpit/Downloads\istockphoto-184086176-612x612.jpg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-12-04 02:40:12 - WARNING - Tesseract OCR is not installed or not found in PATH.
+2025-12-04 02:40:12 - INFO - Classified C:/Users/arpit/Downloads\istockphoto-184086176-612x612.jpg as images
+2025-12-04 02:40:12 - INFO - Moved C:/Users/arpit/Downloads\istockphoto-184086176-612x612.jpg to C:/Users/arpit/OneDrive/Desktop/mini_project1/Organized\Images\istockphoto-184086176-612x612.jpg
+2025-12-04 02:40:13 - INFO - Detected file change: C:/Users/arpit/Downloads\2.jpg
+2025-12-04 02:40:13 - INFO - Processing file: C:/Users/arpit/Downloads\2.jpg
+2025-12-04 02:40:13 - ERROR - Error performing OCR on C:/Users/arpit/Downloads\2.jpg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-12-04 02:40:13 - WARNING - Tesseract OCR is not installed or not found in PATH.
+2025-12-04 02:40:13 - INFO - Classified C:/Users/arpit/Downloads\2.jpg as images
+2025-12-04 02:40:13 - INFO - Moved C:/Users/arpit/Downloads\2.jpg to C:/Users/arpit/OneDrive/Desktop/mini_project1/Organized\Images\2.jpg
+2025-12-04 02:40:14 - INFO - Detected file change: C:/Users/arpit/Downloads\1.jpg
+2025-12-04 02:40:14 - INFO - Processing file: C:/Users/arpit/Downloads\1.jpg
+2025-12-04 02:40:14 - ERROR - Error performing OCR on C:/Users/arpit/Downloads\1.jpg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-12-04 02:40:14 - WARNING - Tesseract OCR is not installed or not found in PATH.
+2025-12-04 02:40:14 - INFO - Classified C:/Users/arpit/Downloads\1.jpg as images
+2025-12-04 02:40:14 - INFO - Moved C:/Users/arpit/Downloads\1.jpg to C:/Users/arpit/OneDrive/Desktop/mini_project1/Organized\Images\1.jpg
+2025-12-04 02:43:39 - INFO - Detected file change: C:/Users/arpit/Downloads\CursorSetup-x64-2.0.34.exe
+2025-12-04 02:43:39 - INFO - Processing file: C:/Users/arpit/Downloads\CursorSetup-x64-2.0.34.exe
+2025-12-04 02:43:39 - INFO - Unsupported file type for content extraction: .exe
+2025-12-04 02:43:39 - INFO - Classified C:/Users/arpit/Downloads\CursorSetup-x64-2.0.34.exe as others
+2025-12-04 02:43:39 - INFO - Moved C:/Users/arpit/Downloads\CursorSetup-x64-2.0.34.exe to C:/Users/arpit/OneDrive/Desktop/mini_project1/Organized\Others\CursorSetup-x64-2.0.34.exe
+2025-12-04 02:43:44 - INFO - Detected file change: C:/Users/arpit/Downloads\python-3.13.7-amd64 (2).exe
+2025-12-04 02:43:44 - INFO - Processing file: C:/Users/arpit/Downloads\python-3.13.7-amd64 (2).exe
+2025-12-04 02:43:44 - INFO - Unsupported file type for content extraction: .exe
+2025-12-04 02:43:44 - INFO - Classified C:/Users/arpit/Downloads\python-3.13.7-amd64 (2).exe as others
+2025-12-04 02:43:44 - INFO - Moved C:/Users/arpit/Downloads\python-3.13.7-amd64 (2).exe to C:/Users/arpit/OneDrive/Desktop/mini_project1/Organized\Others\python-3.13.7-amd64 (2).exe
+2025-12-04 02:43:45 - INFO - Detected file change: C:/Users/arpit/Downloads\CursorSetup-x64-1.7.28.exe
+2025-12-04 02:43:45 - INFO - Processing file: C:/Users/arpit/Downloads\CursorSetup-x64-1.7.28.exe
+2025-12-04 02:43:45 - INFO - Unsupported file type for content extraction: .exe
+2025-12-04 02:43:45 - INFO - Classified C:/Users/arpit/Downloads\CursorSetup-x64-1.7.28.exe as others
+2025-12-04 02:43:45 - INFO - Moved C:/Users/arpit/Downloads\CursorSetup-x64-1.7.28.exe to C:/Users/arpit/OneDrive/Desktop/mini_project1/Organized\Others\CursorSetup-x64-1.7.28.exe
+2025-12-04 02:43:46 - INFO - Detected file change: C:/Users/arpit/Downloads\GitHubDesktopSetup-x64.exe
+2025-12-04 02:43:46 - INFO - Processing file: C:/Users/arpit/Downloads\GitHubDesktopSetup-x64.exe
+2025-12-04 02:43:46 - INFO - Unsupported file type for content extraction: .exe
+2025-12-04 02:43:46 - INFO - Classified C:/Users/arpit/Downloads\GitHubDesktopSetup-x64.exe as others
+2025-12-04 02:43:46 - INFO - Moved C:/Users/arpit/Downloads\GitHubDesktopSetup-x64.exe to C:/Users/arpit/OneDrive/Desktop/mini_project1/Organized\Others\GitHubDesktopSetup-x64.exe
+2025-12-04 02:43:47 - INFO - Detected file change: C:/Users/arpit/Downloads\Git-2.51.0.2-64-bit (1).exe
+2025-12-04 02:43:47 - INFO - Processing file: C:/Users/arpit/Downloads\Git-2.51.0.2-64-bit (1).exe
+2025-12-04 02:43:48 - INFO - Unsupported file type for content extraction: .exe
+2025-12-04 02:43:48 - INFO - Classified C:/Users/arpit/Downloads\Git-2.51.0.2-64-bit (1).exe as others
+2025-12-04 02:43:48 - INFO - Moved C:/Users/arpit/Downloads\Git-2.51.0.2-64-bit (1).exe to C:/Users/arpit/OneDrive/Desktop/mini_project1/Organized\Others\Git-2.51.0.2-64-bit (1).exe
+2025-12-04 02:43:48 - INFO - 127.0.0.1 - - [04/Dec/2025 02:43:48] "GET / HTTP/1.1" 200 -
+2025-12-04 02:43:48 - INFO - 127.0.0.1 - - [04/Dec/2025 02:43:48] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-04 02:43:49 - INFO - Detected file change: C:/Users/arpit/Downloads\Git-2.51.0.2-64-bit.exe
+2025-12-04 02:43:49 - INFO - Processing file: C:/Users/arpit/Downloads\Git-2.51.0.2-64-bit.exe
+2025-12-04 02:43:49 - INFO - Unsupported file type for content extraction: .exe
+2025-12-04 02:43:49 - INFO - Classified C:/Users/arpit/Downloads\Git-2.51.0.2-64-bit.exe as others
+2025-12-04 02:43:49 - INFO - Moved C:/Users/arpit/Downloads\Git-2.51.0.2-64-bit.exe to C:/Users/arpit/OneDrive/Desktop/mini_project1/Organized\Others\Git-2.51.0.2-64-bit.exe
+2025-12-04 02:44:11 - INFO - Watcher stopped.
+2025-12-04 02:50:44 - INFO - Starting Autonomous File Organizer...
+2025-12-04 02:50:44 - INFO - Web Interface started at http://localhost:5000
+2025-12-04 02:50:44 - INFO - Started watching directory: C:/Users/arpit/Downloads
+2025-12-04 02:50:44 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-04 02:50:44 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-04 02:50:51 - INFO - 127.0.0.1 - - [04/Dec/2025 02:50:51] "GET / HTTP/1.1" 200 -
+2025-12-04 02:50:51 - INFO - 127.0.0.1 - - [04/Dec/2025 02:50:51] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-04 02:50:56 - INFO - 127.0.0.1 - - [04/Dec/2025 02:50:56] "GET / HTTP/1.1" 200 -
+2025-12-04 02:50:56 - INFO - 127.0.0.1 - - [04/Dec/2025 02:50:56] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-04 02:51:06 - INFO - 127.0.0.1 - - [04/Dec/2025 02:51:06] "GET / HTTP/1.1" 200 -
+2025-12-04 02:51:06 - INFO - 127.0.0.1 - - [04/Dec/2025 02:51:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-04 02:51:26 - INFO - 127.0.0.1 - - [04/Dec/2025 02:51:26] "GET /logs HTTP/1.1" 200 -
+2025-12-04 02:51:43 - INFO - Undid move: C:/Users/arpit/OneDrive/Desktop/mini_project1/Organized\Others\Git-2.51.0.2-64-bit.exe -> C:/Users/arpit/Downloads\Git-2.51.0.2-64-bit.exe
+2025-12-04 02:51:43 - INFO - 127.0.0.1 - - [04/Dec/2025 02:51:43] "[32mPOST /undo HTTP/1.1[0m" 302 -
+2025-12-04 02:51:43 - INFO - 127.0.0.1 - - [04/Dec/2025 02:51:43] "GET / HTTP/1.1" 200 -
+2025-12-04 02:51:44 - INFO - 127.0.0.1 - - [04/Dec/2025 02:51:44] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-04 02:51:44 - INFO - Detected file change: C:/Users/arpit/Downloads\Git-2.51.0.2-64-bit.exe
+2025-12-04 02:51:44 - INFO - Processing file: C:/Users/arpit/Downloads\Git-2.51.0.2-64-bit.exe
+2025-12-04 02:51:44 - INFO - Unsupported file type for content extraction: .exe
+2025-12-04 02:51:44 - INFO - Classified C:/Users/arpit/Downloads\Git-2.51.0.2-64-bit.exe as others
+2025-12-04 02:51:44 - INFO - Added to pending: C:/Users/arpit/Downloads\Git-2.51.0.2-64-bit.exe (others)
+2025-12-04 02:51:44 - INFO - Queued C:/Users/arpit/Downloads\Git-2.51.0.2-64-bit.exe for approval.
+2025-12-04 02:51:48 - INFO - Undid move: C:/Users/arpit/OneDrive/Desktop/mini_project1/Organized\Others\Git-2.51.0.2-64-bit (1).exe -> C:/Users/arpit/Downloads\Git-2.51.0.2-64-bit (1).exe
+2025-12-04 02:51:48 - INFO - 127.0.0.1 - - [04/Dec/2025 02:51:48] "[32mPOST /undo HTTP/1.1[0m" 302 -
+2025-12-04 02:51:48 - INFO - 127.0.0.1 - - [04/Dec/2025 02:51:48] "GET / HTTP/1.1" 200 -
+2025-12-04 02:51:48 - INFO - 127.0.0.1 - - [04/Dec/2025 02:51:48] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-04 02:51:49 - INFO - Detected file change: C:/Users/arpit/Downloads\Git-2.51.0.2-64-bit (1).exe
+2025-12-04 02:51:49 - INFO - Processing file: C:/Users/arpit/Downloads\Git-2.51.0.2-64-bit (1).exe
+2025-12-04 02:51:49 - INFO - Unsupported file type for content extraction: .exe
+2025-12-04 02:51:49 - INFO - Classified C:/Users/arpit/Downloads\Git-2.51.0.2-64-bit (1).exe as others
+2025-12-04 02:51:49 - INFO - Added to pending: C:/Users/arpit/Downloads\Git-2.51.0.2-64-bit (1).exe (others)
+2025-12-04 02:51:49 - INFO - Queued C:/Users/arpit/Downloads\Git-2.51.0.2-64-bit (1).exe for approval.
+2025-12-04 02:51:52 - INFO - Undid move: C:/Users/arpit/OneDrive/Desktop/mini_project1/Organized\Others\GitHubDesktopSetup-x64.exe -> C:/Users/arpit/Downloads\GitHubDesktopSetup-x64.exe
+2025-12-04 02:51:52 - INFO - 127.0.0.1 - - [04/Dec/2025 02:51:52] "[32mPOST /undo HTTP/1.1[0m" 302 -
+2025-12-04 02:51:52 - INFO - 127.0.0.1 - - [04/Dec/2025 02:51:52] "GET / HTTP/1.1" 200 -
+2025-12-04 02:51:53 - INFO - 127.0.0.1 - - [04/Dec/2025 02:51:53] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-04 02:51:53 - INFO - Detected file change: C:/Users/arpit/Downloads\GitHubDesktopSetup-x64.exe
+2025-12-04 02:51:53 - INFO - Processing file: C:/Users/arpit/Downloads\GitHubDesktopSetup-x64.exe
+2025-12-04 02:51:53 - INFO - Unsupported file type for content extraction: .exe
+2025-12-04 02:51:53 - INFO - Classified C:/Users/arpit/Downloads\GitHubDesktopSetup-x64.exe as others
+2025-12-04 02:51:53 - INFO - Added to pending: C:/Users/arpit/Downloads\GitHubDesktopSetup-x64.exe (others)
+2025-12-04 02:51:53 - INFO - Queued C:/Users/arpit/Downloads\GitHubDesktopSetup-x64.exe for approval.
+2025-12-04 02:51:57 - INFO - Undid move: C:/Users/arpit/OneDrive/Desktop/mini_project1/Organized\Others\CursorSetup-x64-1.7.28.exe -> C:/Users/arpit/Downloads\CursorSetup-x64-1.7.28.exe
+2025-12-04 02:51:57 - INFO - 127.0.0.1 - - [04/Dec/2025 02:51:57] "[32mPOST /undo HTTP/1.1[0m" 302 -
+2025-12-04 02:51:57 - INFO - 127.0.0.1 - - [04/Dec/2025 02:51:57] "GET / HTTP/1.1" 200 -
+2025-12-04 02:51:57 - INFO - 127.0.0.1 - - [04/Dec/2025 02:51:57] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-04 02:51:58 - INFO - Detected file change: C:/Users/arpit/Downloads\CursorSetup-x64-1.7.28.exe
+2025-12-04 02:51:58 - INFO - Processing file: C:/Users/arpit/Downloads\CursorSetup-x64-1.7.28.exe
+2025-12-04 02:51:58 - INFO - Unsupported file type for content extraction: .exe
+2025-12-04 02:51:58 - INFO - Classified C:/Users/arpit/Downloads\CursorSetup-x64-1.7.28.exe as others
+2025-12-04 02:51:58 - INFO - Added to pending: C:/Users/arpit/Downloads\CursorSetup-x64-1.7.28.exe (others)
+2025-12-04 02:51:58 - INFO - Queued C:/Users/arpit/Downloads\CursorSetup-x64-1.7.28.exe for approval.
+2025-12-04 02:52:03 - INFO - Undid move: C:/Users/arpit/OneDrive/Desktop/mini_project1/Organized\Others\python-3.13.7-amd64 (2).exe -> C:/Users/arpit/Downloads\python-3.13.7-amd64 (2).exe
+2025-12-04 02:52:03 - INFO - 127.0.0.1 - - [04/Dec/2025 02:52:03] "[32mPOST /undo HTTP/1.1[0m" 302 -
+2025-12-04 02:52:03 - INFO - 127.0.0.1 - - [04/Dec/2025 02:52:03] "GET / HTTP/1.1" 200 -
+2025-12-04 02:52:03 - INFO - 127.0.0.1 - - [04/Dec/2025 02:52:03] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-04 02:52:04 - INFO - Detected file change: C:/Users/arpit/Downloads\python-3.13.7-amd64 (2).exe
+2025-12-04 02:52:04 - INFO - Processing file: C:/Users/arpit/Downloads\python-3.13.7-amd64 (2).exe
+2025-12-04 02:52:04 - INFO - Unsupported file type for content extraction: .exe
+2025-12-04 02:52:04 - INFO - Classified C:/Users/arpit/Downloads\python-3.13.7-amd64 (2).exe as others
+2025-12-04 02:52:04 - INFO - Added to pending: C:/Users/arpit/Downloads\python-3.13.7-amd64 (2).exe (others)
+2025-12-04 02:52:04 - INFO - Queued C:/Users/arpit/Downloads\python-3.13.7-amd64 (2).exe for approval.
+2025-12-04 02:52:50 - INFO - Detected file change: C:/Users/arpit/Downloads\7ccc908f-44cc-48f4-bba9-4aeaaf8297e3.tmp
+2025-12-04 02:52:50 - INFO - Processing file: C:/Users/arpit/Downloads\7ccc908f-44cc-48f4-bba9-4aeaaf8297e3.tmp
+2025-12-04 02:52:50 - INFO - Unsupported file type for content extraction: .tmp
+2025-12-04 02:52:50 - INFO - Classified C:/Users/arpit/Downloads\7ccc908f-44cc-48f4-bba9-4aeaaf8297e3.tmp as others
+2025-12-04 02:52:50 - INFO - Added to pending: C:/Users/arpit/Downloads\7ccc908f-44cc-48f4-bba9-4aeaaf8297e3.tmp (others)
+2025-12-04 02:52:50 - INFO - Queued C:/Users/arpit/Downloads\7ccc908f-44cc-48f4-bba9-4aeaaf8297e3.tmp for approval.
+2025-12-04 02:52:58 - INFO - Detected file change: C:/Users/arpit/Downloads\pngtree-vector-creative-water-conservation-png-image_17326472.png
+2025-12-04 02:52:58 - INFO - Processing file: C:/Users/arpit/Downloads\pngtree-vector-creative-water-conservation-png-image_17326472.png
+2025-12-04 02:52:58 - ERROR - Error performing OCR on C:/Users/arpit/Downloads\pngtree-vector-creative-water-conservation-png-image_17326472.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-12-04 02:52:58 - WARNING - Tesseract OCR is not installed or not found in PATH.
+2025-12-04 02:52:58 - INFO - Classified C:/Users/arpit/Downloads\pngtree-vector-creative-water-conservation-png-image_17326472.png as images
+2025-12-04 02:52:58 - INFO - Added to pending: C:/Users/arpit/Downloads\pngtree-vector-creative-water-conservation-png-image_17326472.png (images)
+2025-12-04 02:52:58 - INFO - Queued C:/Users/arpit/Downloads\pngtree-vector-creative-water-conservation-png-image_17326472.png for approval.
+2025-12-04 02:53:06 - INFO - Detected file change: C:/Users/arpit/Downloads\fbd9d030-99e3-45e5-827c-17fbf309cc03.tmp
+2025-12-04 02:53:06 - INFO - Processing file: C:/Users/arpit/Downloads\fbd9d030-99e3-45e5-827c-17fbf309cc03.tmp
+2025-12-04 02:53:06 - INFO - Unsupported file type for content extraction: .tmp
+2025-12-04 02:53:06 - INFO - Classified C:/Users/arpit/Downloads\fbd9d030-99e3-45e5-827c-17fbf309cc03.tmp as others
+2025-12-04 02:53:06 - INFO - Added to pending: C:/Users/arpit/Downloads\fbd9d030-99e3-45e5-827c-17fbf309cc03.tmp (others)
+2025-12-04 02:53:06 - INFO - Queued C:/Users/arpit/Downloads\fbd9d030-99e3-45e5-827c-17fbf309cc03.tmp for approval.
+2025-12-04 02:53:07 - INFO - Detected file change: C:/Users/arpit/Downloads\Unconfirmed 302881.crdownload
+2025-12-04 02:53:07 - INFO - Processing file: C:/Users/arpit/Downloads\Unconfirmed 302881.crdownload
+2025-12-04 02:53:07 - INFO - Unsupported file type for content extraction: .crdownload
+2025-12-04 02:53:07 - INFO - Classified C:/Users/arpit/Downloads\Unconfirmed 302881.crdownload as others
+2025-12-04 02:53:07 - INFO - Added to pending: C:/Users/arpit/Downloads\Unconfirmed 302881.crdownload (others)
+2025-12-04 02:53:07 - INFO - Queued C:/Users/arpit/Downloads\Unconfirmed 302881.crdownload for approval.
+2025-12-04 02:53:08 - INFO - Detected file change: C:/Users/arpit/Downloads\istockphoto-174662203-612x612.jpg
+2025-12-04 02:53:08 - INFO - Processing file: C:/Users/arpit/Downloads\istockphoto-174662203-612x612.jpg
+2025-12-04 02:53:08 - ERROR - Error performing OCR on C:/Users/arpit/Downloads\istockphoto-174662203-612x612.jpg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-12-04 02:53:08 - WARNING - Tesseract OCR is not installed or not found in PATH.
+2025-12-04 02:53:08 - INFO - Classified C:/Users/arpit/Downloads\istockphoto-174662203-612x612.jpg as images
+2025-12-04 02:53:08 - INFO - Added to pending: C:/Users/arpit/Downloads\istockphoto-174662203-612x612.jpg (images)
+2025-12-04 02:53:08 - INFO - Queued C:/Users/arpit/Downloads\istockphoto-174662203-612x612.jpg for approval.
+2025-12-04 02:53:23 - INFO - 127.0.0.1 - - [04/Dec/2025 02:53:23] "GET / HTTP/1.1" 200 -
+2025-12-04 02:53:23 - INFO - 127.0.0.1 - - [04/Dec/2025 02:53:23] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-04 02:55:31 - INFO - Watcher stopped.
+2025-12-04 02:55:41 - INFO - Starting Autonomous File Organizer...
+2025-12-04 02:55:41 - INFO - Web Interface started at http://localhost:5000
+2025-12-04 02:55:41 - INFO - Started watching directory: C:/Users/arpit/Downloads
+2025-12-04 02:55:41 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-04 02:55:41 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-04 02:55:46 - INFO - 127.0.0.1 - - [04/Dec/2025 02:55:46] "GET / HTTP/1.1" 200 -
+2025-12-04 02:55:46 - INFO - 127.0.0.1 - - [04/Dec/2025 02:55:46] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-04 02:55:53 - INFO - 127.0.0.1 - - [04/Dec/2025 02:55:53] "GET /logs HTTP/1.1" 200 -
+2025-12-04 02:57:15 - INFO - 127.0.0.1 - - [04/Dec/2025 02:57:15] "GET / HTTP/1.1" 200 -
+2025-12-04 02:57:15 - INFO - 127.0.0.1 - - [04/Dec/2025 02:57:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-04 02:57:36 - INFO - Watcher stopped.
+2025-12-04 02:57:45 - INFO - Starting Autonomous File Organizer...
+2025-12-04 02:57:45 - INFO - Web Interface started at http://localhost:5000
+2025-12-04 02:57:45 - INFO - Started watching directory: C:/Users/arpit/Downloads
+2025-12-04 02:57:45 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-04 02:57:45 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-04 02:57:49 - INFO - 127.0.0.1 - - [04/Dec/2025 02:57:49] "GET / HTTP/1.1" 200 -
+2025-12-04 02:57:49 - INFO - 127.0.0.1 - - [04/Dec/2025 02:57:49] "GET /static/style.css?v=3 HTTP/1.1" 200 -
+2025-12-04 02:57:56 - INFO - 127.0.0.1 - - [04/Dec/2025 02:57:56] "GET / HTTP/1.1" 200 -
+2025-12-04 02:57:56 - INFO - 127.0.0.1 - - [04/Dec/2025 02:57:56] "[36mGET /static/style.css?v=3 HTTP/1.1[0m" 304 -
+2025-12-04 02:58:12 - INFO - Moved C:/Users/arpit/Downloads\pngtree-vector-creative-water-conservation-png-image_17326472.png to C:/Users/arpit/OneDrive/Desktop/mini_project1/Organized\Images\pngtree-vector-creative-water-conservation-png-image_17326472.png
+2025-12-04 02:58:12 - INFO - 127.0.0.1 - - [04/Dec/2025 02:58:12] "[32mPOST /approve/bebdd919-57b9-4d4f-a040-254c28338da9 HTTP/1.1[0m" 302 -
+2025-12-04 02:58:12 - INFO - 127.0.0.1 - - [04/Dec/2025 02:58:12] "GET / HTTP/1.1" 200 -
+2025-12-04 02:58:12 - INFO - 127.0.0.1 - - [04/Dec/2025 02:58:12] "[36mGET /static/style.css?v=3 HTTP/1.1[0m" 304 -
+2025-12-04 02:58:21 - INFO - 127.0.0.1 - - [04/Dec/2025 02:58:21] "GET /logs HTTP/1.1" 200 -
+2025-12-04 03:00:00 - INFO - Watcher stopped.
+2025-12-04 03:00:09 - INFO - Starting Autonomous File Organizer...
+2025-12-04 03:00:09 - INFO - Web Interface started at http://localhost:5000
+2025-12-04 03:00:09 - INFO - Started watching directory: C:/Users/arpit/Downloads
+2025-12-04 03:00:09 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-04 03:00:09 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-04 03:00:13 - INFO - 127.0.0.1 - - [04/Dec/2025 03:00:13] "GET / HTTP/1.1" 200 -
+2025-12-04 03:00:14 - INFO - 127.0.0.1 - - [04/Dec/2025 03:00:14] "[36mGET /static/style.css?v=3 HTTP/1.1[0m" 304 -
+2025-12-04 03:00:18 - INFO - 127.0.0.1 - - [04/Dec/2025 03:00:18] "GET /pending HTTP/1.1" 200 -
+2025-12-04 03:00:19 - INFO - 127.0.0.1 - - [04/Dec/2025 03:00:19] "[36mGET /static/style.css?v=3 HTTP/1.1[0m" 304 -
+2025-12-04 03:00:23 - INFO - 127.0.0.1 - - [04/Dec/2025 03:00:23] "GET / HTTP/1.1" 200 -
+2025-12-04 03:00:23 - INFO - 127.0.0.1 - - [04/Dec/2025 03:00:23] "[36mGET /static/style.css?v=3 HTTP/1.1[0m" 304 -
+2025-12-04 03:01:56 - INFO - Watcher stopped.
+2025-12-04 03:02:11 - INFO - Starting Autonomous File Organizer...
+2025-12-04 03:02:11 - INFO - Web Interface started at http://localhost:5000
+2025-12-04 03:02:11 - INFO - Started watching directory: C:/Users/arpit/Downloads
+2025-12-04 03:02:11 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-04 03:02:11 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-04 03:02:17 - INFO - Detected file change: C:/Users/arpit/Downloads\desktop.ini
+2025-12-04 03:02:17 - INFO - Processing file: C:/Users/arpit/Downloads\desktop.ini
+2025-12-04 03:02:17 - INFO - Unsupported file type for content extraction: .ini
+2025-12-04 03:02:17 - INFO - Classified C:/Users/arpit/Downloads\desktop.ini as others
+2025-12-04 03:02:17 - INFO - Added to pending: C:/Users/arpit/Downloads\desktop.ini (others)
+2025-12-04 03:02:17 - INFO - Queued C:/Users/arpit/Downloads\desktop.ini for approval.
+2025-12-04 03:02:52 - INFO - 127.0.0.1 - - [04/Dec/2025 03:02:52] "GET / HTTP/1.1" 200 -
+2025-12-04 03:02:52 - INFO - 127.0.0.1 - - [04/Dec/2025 03:02:52] "[36mGET /static/style.css?v=3 HTTP/1.1[0m" 304 -
+2025-12-04 03:03:00 - INFO - 127.0.0.1 - - [04/Dec/2025 03:03:00] "GET /pending HTTP/1.1" 200 -
+2025-12-04 03:03:00 - INFO - 127.0.0.1 - - [04/Dec/2025 03:03:00] "[36mGET /static/style.css?v=3 HTTP/1.1[0m" 304 -
+2025-12-04 03:04:34 - INFO - Watcher stopped.
+2025-12-04 03:04:43 - INFO - Starting Autonomous File Organizer...
+2025-12-04 03:04:43 - INFO - Web Interface started at http://localhost:5000
+2025-12-04 03:04:43 - INFO - Started watching directory: C:/Users/arpit/Downloads
+2025-12-04 03:04:44 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-04 03:04:44 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-04 03:04:46 - INFO - 127.0.0.1 - - [04/Dec/2025 03:04:46] "GET /pending HTTP/1.1" 200 -
+2025-12-04 03:04:46 - INFO - 127.0.0.1 - - [04/Dec/2025 03:04:46] "[36mGET /static/style.css?v=3 HTTP/1.1[0m" 304 -
+2025-12-04 03:04:54 - INFO - Moved C:/Users/arpit/Downloads\istockphoto-174662203-612x612.jpg to D:/Organized\Images\istockphoto-174662203-612x612.jpg
+2025-12-04 03:04:54 - INFO - 127.0.0.1 - - [04/Dec/2025 03:04:54] "[32mPOST /approve/9a89b376-b7ab-441b-bd2c-c8917689163c HTTP/1.1[0m" 302 -
+2025-12-04 03:04:54 - INFO - 127.0.0.1 - - [04/Dec/2025 03:04:54] "GET /pending HTTP/1.1" 200 -
+2025-12-04 03:04:55 - INFO - 127.0.0.1 - - [04/Dec/2025 03:04:55] "[36mGET /static/style.css?v=3 HTTP/1.1[0m" 304 -
+2025-12-04 03:07:53 - INFO - Watcher stopped.
+2025-12-04 03:08:03 - INFO - Starting Autonomous File Organizer...
+2025-12-04 03:08:03 - INFO - Web Interface started at http://localhost:5000
+2025-12-04 03:08:03 - INFO - Started watching directory: C:/Users/arpit/Downloads
+2025-12-04 03:08:03 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-04 03:08:03 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-04 03:08:17 - INFO - 127.0.0.1 - - [04/Dec/2025 03:08:17] "GET /pending HTTP/1.1" 200 -
+2025-12-04 03:08:17 - INFO - 127.0.0.1 - - [04/Dec/2025 03:08:17] "GET /static/style.css?v=4 HTTP/1.1" 200 -
+2025-12-04 03:08:20 - INFO - 127.0.0.1 - - [04/Dec/2025 03:08:20] "GET / HTTP/1.1" 200 -
+2025-12-04 03:08:20 - INFO - 127.0.0.1 - - [04/Dec/2025 03:08:20] "[36mGET /static/style.css?v=4 HTTP/1.1[0m" 304 -
+2025-12-04 03:10:24 - INFO - Watcher stopped.

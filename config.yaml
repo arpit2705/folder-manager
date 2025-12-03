@@ -1,0 +1,37 @@
+# Configuration for Autonomous File Organizer
+
+# Directory to monitor
+monitored_directory: "C:/Users/arpit/Downloads"
+
+# Target directories for categories (relative to monitored_directory or absolute)
+# If relative, they will be created inside the monitored directory (or a separate 'Organized' folder if preferred)
+# For safety, let's organize them into a specific "Organized" folder to avoid cluttering Downloads further.
+base_target_directory: "D:/Organized"
+
+categories:
+  bank_statements:
+    path: "Bank Statements"
+    keywords: ["statement", "bank", "invoice", "transaction", "credit card"]
+  assignments:
+    path: "College Assignments"
+    keywords: ["assignment", "homework", "lab", "report", "thesis", "project"]
+  images:
+    path: "Images"
+    extensions: [".jpg", ".jpeg", ".png", ".gif", ".bmp"]
+  documents:
+    path: "Documents"
+    extensions: [".pdf", ".docx", ".txt", ".md"]
+  others:
+    path: "Others"
+
+# Classification Settings
+classification:
+  use_llm: false
+  llm_provider: "openai" # or "gemini"
+  llm_api_key: "" # Set via environment variable preferably
+  use_local_ml: true
+  
+# System Settings
+logging:
+  level: "INFO"
+  file: "activity.log"
